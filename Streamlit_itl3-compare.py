@@ -118,7 +118,7 @@ async def main():
         <a href='https://lab.productivity.ac.uk/' target='_blank'>
             <img src='data:image/png;base64,{logo_base64}' style='height:30px;'>
         </a>
-        <a href='https://doi.org/10.48420/30030220' target='_blank'>
+        <a href='https://doi.org/10.48420/35118295' target='_blank'>
             <img src='data:image/png;base64,{figshare_base64}' style='height:50px;'>
         </a>
     </div>
@@ -135,19 +135,21 @@ async def main():
     )
 
     driver = {
-        'GVA per hour worked': ['Productivity measured as Gross Value Added per hour worked', '2023', '2004', '<a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/datasets/subregionalproductivitylabourproductivitygvaperhourworkedandgvaperfilledjobindicesbyuknuts2andnuts3subregions" target="_blank">Source</a>'],
+        'GVA per hour worked': ['Productivity measured as Gross Value Added per hour worked', '2024', '2008', '<a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/datasets/subregionalproductivitylabourproductivitygvaperhourworkedandgvaperfilledjobindicesbyuknuts2andnuts3subregions" target="_blank">Source</a>'],
         'Export Intensity': ['Exports as a percentage of GDP ', '2023', '2016', '<a href="https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/datasets/subnationaltradeingoods" target="_blank">Source</a>'],
-        'New Businesses': ['New firms as a percentage of total active firms', '2023', '2017', '<a href="https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable" target="_blank">Source</a>'],
+        'New Businesses': ['New firms as a percentage of total active firms', '2024', '2017', '<a href="https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable" target="_blank">Source</a>'],
+        'High Growth Businesses': ['High growth firms as a percentage of total active firms', '2024', '2017', '<a href="https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable" target="_blank">Source</a>'],
         'Low Skilled': ["Percentage of the working-age population with NVQ1/RQF1 or ‘no qualifications’", '2024', '2016', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
         'High Skilled': ["Percentage of the working-age population with qualification at NVQ4+/RQF4+ level", '2024', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
+        'Employees Receiving Training': ["Percentage of employees who have received training in the last 13 weeks", '2024', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
         'Active': ['Percentage of the working-age population active in employment', '2024', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
         'Inactive due to Illness': ['Percentage of <i>inactive</i> working age population, inactive due to ill health', '2024', '2014', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
-        'Working Age': ['Percentage of the total population that are of working age (aged 16-64)', '2023', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
-        '5G connectivity': ['Percentage of outdoor areas with 5G service access from at least one mobile network operator', '2025', '2023', '<a href="https://www.ofcom.org.uk/research-and-data/multi-sector-research/infrastructure-research" target="_blank">Source</a>'],
-        'Gigabit connectivity': ['Percentage of premises that have access to a gigabit connection', '2025', '2021', '<a href="https://www.ofcom.org.uk/research-and-data/multi-sector-research/infrastructure-research" target="_blank">Source</a>'],
-        'GFCF per job': ['Gross fixed capital formation per job, total amount of investment in tangible and intangible assets', '2020', '2008', '<a href="https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype" target="_blank">Source</a>'],
-        'ICT per job': ['Total amount of investment in ICT equipment per job', '2020', '2008', '<a href="https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype" target="_blank">Source</a>'],
-        'Intangibles per job': ['Total amount of investment in intangible capital per job', '2020', '2008', '<a href="https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype" target="_blank">Source</a>']
+        'Working Age': ['Percentage of the total population that are of working age (aged 16-64)', '2024', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
+        'NEET rate': ["Percentage of young people who are not in employment, education, or training", '2024', '2012', '<a href="https://www.nomisweb.co.uk/datasets/apsnew" target="_blank">Source</a>'],
+        '5G connectivity': ['Percentage of outdoor areas with 5G service access from at least one mobile network operator', '2026', '2023', '<a href="https://www.ofcom.org.uk/research-and-data/multi-sector-research/infrastructure-research" target="_blank">Source</a>'],
+        'Gigabit connectivity': ['Percentage of premises that have access to a gigabit connection', '2026', '2021', '<a href="https://www.ofcom.org.uk/research-and-data/multi-sector-research/infrastructure-research" target="_blank">Source</a>'],
+        'GFCF per job': ['Gross fixed capital formation per job, total amount of investment in tangible and intangible assets', '2022', '2008', '<a href="https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype" target="_blank">Source</a>'],
+        'EV charging per 100k': ['Number of electric vehicle charging points per 100,000 people', '2024', '2008', '<a href="https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype" target="_blank">Source</a>'],
     }
     # Filter indicator
     indicators = driver.keys()
@@ -236,7 +238,7 @@ async def main():
     
     carousel_items = ""
     # Convert Plotly bar charts to HTML
-    for i, indicator in enumerate([ind for ind in list(indicators)[1:] if ind != 'Low Skilled']):
+    for i, indicator in enumerate([ind for ind in list(indicators)[1:] if ind not in ['Low Skilled', 'NEET rate']]):
         bar = visualisations.bar(all_data, indicator, [selected_itl3_1, selected_itl3_2], driver[indicator][0])
         bar = bar.to_html(full_html=False, include_plotlyjs='cdn')
         # Set the first item as active
